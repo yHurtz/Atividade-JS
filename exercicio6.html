@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercício 6 - Semáforo Interativo</title>
+  <style>
+    .semaforo {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 80px;
+      padding: 12px;
+      background-color: #222;
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+
+    .luz {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      opacity: 0.3;
+      transition: opacity 0.2s ease;
+    }
+
+    .vermelha {
+      background-color: #e53935;
+    }
+
+    .amarela {
+      background-color: #fdd835;
+    }
+
+    .verde {
+      background-color: #43a047;
+    }
+
+    .luz.acesa {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="semaforo">
+    <div class="luz vermelha acesa"></div>
+    <div class="luz amarela"></div>
+    <div class="luz verde"></div>
+  </div>
+
+  <button id="btnProximo">Próximo</button>
+
+  <script src="exercicio6.js"></script>
+</body>
+</html>
